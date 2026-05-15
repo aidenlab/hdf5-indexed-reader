@@ -1,6 +1,6 @@
 {
   "name": "hdf5-indexed-reader",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Module based on jsfive for efficient remote access of very large HDF5 files",
   "type": "module",
   "main": "./dist/hdf5-indexed-reader.node.mjs",
